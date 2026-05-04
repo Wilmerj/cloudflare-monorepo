@@ -1,0 +1,13 @@
+{
+  "name": "waitly-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-04-01"
+  // When ready, uncomment to bind D1:
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB",
+  //     "database_name": "waitly-db",
+  //     "database_id": "<your-database-id>"
+  //   }
+  // ]
+}
